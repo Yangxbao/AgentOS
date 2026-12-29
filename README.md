@@ -1,28 +1,8 @@
-<div align="center">
+<img src=".github/cover.svg" width="100%" alt="AgentOS — Python  /  FastAPI  /  React" />
 
-# 🏢 AgentOS
+**AgentOS**　在本机组建 AI 团队，按岗位分派任务、限制工具权限，并在审批页预览和签收交付物。
 
-**AI 数字员工协作操作系统 — 像经营一家真实公司一样，让 AI 团队为你交付成果**
-
-[![Tests](https://img.shields.io/badge/tests-392%20passed-brightgreen)](#-质量与测试)
-[![Browser Acceptance](https://img.shields.io/badge/browser%20acceptance-32%2F32-blue)](#-质量与测试)
-[![Python](https://img.shields.io/badge/python-3.13-3776AB?logo=python&logoColor=white)](requirements.txt)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.162-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](apps/web)
-[![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
-[![Local First](https://img.shields.io/badge/local--first-127.0.0.1%20only-orange)](#-安全与治理)
-
-**不是多 AI 聊天工具。** 每个 AI 员工有独立的身份、岗位、能力、权限和私有记忆；员工之间真实协作并互相验证；
-交付物在审批卡片里**直接看到实际效果**；你始终拥有最终签收权。
-
-*English one-liner: AgentOS is a locally-run "AI company" OS — org chart, job positions, permission layers,
-task assignment, multi-agent execution with tool governance, and human sign-off gates.*
-
-[快速开始](#-快速开始) · [系统一览](#-系统一览) · [真实交付案例](#-ai-团队真实交付案例) · [参与共创](#-参与共创)
-
-</div>
-
----
+[快速开始](#-快速开始)　·　[交付案例](#-ai-团队真实交付案例)　·　[架构](#-架构)
 
 ## 📸 系统一览
 
